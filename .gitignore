@@ -1,0 +1,18 @@
+# 系统与临时文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+._*
+
+# Office / 编辑器临时文件
+~$*
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# 编辑器配置
+.vscode/
+.idea/
